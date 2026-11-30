@@ -16,6 +16,10 @@ Fully connected: 500 → 256 → 128 → 50 → 28
 Output: 28 letter classes
 Total parameters: 174,870
 
+Used SILU as the activation function.
+Used ADAMw as the optimizer
+Used Cross-Entropy Loss function
+
 The model has 28 Arabic letter classes:
 
 ## Arabic Letter Classes
@@ -52,3 +56,5 @@ The model has 28 Arabic letter classes:
 | 27 | Thal | ذ |
 
 Trained on an RX 9070xt
+
+30 Epochs of 60 passes for about 98% accuracy.
