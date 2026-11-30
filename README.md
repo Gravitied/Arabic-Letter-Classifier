@@ -7,6 +7,8 @@ Takes any ingested image and greyscales it to make sure the model doesn't predic
 
 initially had a larger 500k parameter model, but figured it was overparameterized and chose to go with 174870 parameters instead
 
+Uses pytorch and torchvision
+
 Input: batch, 3, 32, 32 RGB images
 Conv1: 3 → 10 channels, 5×5 kernels
 Conv2: 10 → 20 channels, 5×5 kernels
@@ -16,34 +18,37 @@ Total parameters: 174,870
 
 The model has 28 Arabic letter classes:
 
-Index	Letter class	Arabic letter
-0	alef	ا
-1	reh	ر
-2	zain	ز
-3	seen	س
-4	sheen	ش
-5	sad	ص
-6	dad	ض
-7	tah	ط
-8	zah	ظ
-9	ain	ع
-10	ghain	غ
-11	beh	ب
-12	feh	ف
-13	qaf	ق
-14	kaf	ك
-15	lam	ل
-16	meem	م
-17	noon	ن
-18	heh	ه
-19	waw	و
-20	yeh	ي
-21	teh	ت
-22	theh	ث
-23	jeem	ج
-24	hah	ح
-25	khah	خ
-26	dal	د
-27	thal	ذ
+## Arabic Letter Classes
+
+| Index # | Letter | Arabic |
+|------:|--------|:------:|
+| 0 | Alef | ا |
+| 1 | Reh | ر |
+| 2 | Zain | ز |
+| 3 | Seen | س |
+| 4 | Sheen | ش |
+| 5 | Sad | ص |
+| 6 | Dad | ض |
+| 7 | Tah | ط |
+| 8 | Zah | ظ |
+| 9 | Ain | ع |
+| 10 | Ghain | غ |
+| 11 | Beh | ب |
+| 12 | Feh | ف |
+| 13 | Qaf | ق |
+| 14 | Kaf | ك |
+| 15 | Lam | ل |
+| 16 | Meem | م |
+| 17 | Noon | ن |
+| 18 | Heh | ه |
+| 19 | Waw | و |
+| 20 | Yeh | ي |
+| 21 | Teh | ت |
+| 22 | Theh | ث |
+| 23 | Jeem | ج |
+| 24 | Hah | ح |
+| 25 | Khah | خ |
+| 26 | Dal | د |
+| 27 | Thal | ذ |
 
 Trained on an RX 9070xt
